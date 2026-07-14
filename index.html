@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ResumeAI — Free AI Resume Builder | ATS-Friendly Resumes in Minutes</title>
+    <meta name="description" content="Build a polished, ATS-friendly resume in minutes. Fill out a simple form and let AI rewrite it professionally — stronger bullet points, better wording, perfect grammar. Free, private, no sign-up." />
+    <meta name="keywords" content="resume builder, AI resume, ATS friendly resume, CV builder, free resume maker" />
+    <meta name="author" content="ResumeAI" />
+    <meta name="robots" content="index, follow" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://ai-resume-builder.netlify.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="ResumeAI — Free AI Resume Builder" />
+    <meta property="og:description" content="Fill out a simple form, let AI polish it, download an ATS-friendly PDF. Free and private — nothing is stored." />
+    <meta property="og:url" content="https://ai-resume-builder.netlify.app/" />
+    <meta property="og:site_name" content="ResumeAI" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="ResumeAI — Free AI Resume Builder" />
+    <meta name="twitter:description" content="Fill out a simple form, let AI polish it, download an ATS-friendly PDF. Free and private — nothing is stored." />
+
+    <!-- Prevent dark-mode flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var pref = localStorage.getItem("resumeai-theme");
+          var dark = pref ? pref === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (dark) document.documentElement.classList.add("dark");
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white dark:bg-slate-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
