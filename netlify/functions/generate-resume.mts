@@ -28,7 +28,7 @@ You will receive resume data as JSON. Rewrite and enhance it following these rul
 2. Rewrite text professionally and confidently, using powerful action verbs (Led, Built, Improved, Delivered, Streamlined...).
 3. Remove repetition and filler words. Improve readability.
 4. Use ATS-friendly wording and naturally optimize keywords relevant to the person's professional title.
-5. Turn work-experience and project descriptions into strong, concise bullet points (2-5 bullets each).
+5. Turn work-experience and project descriptions into strong, concise bullet points (2-5 bullets each),and organize all entries in reverse chronological order (most recent first).
 6. Write or improve the professional summary: 2-4 impactful sentences tailored to the professional title.
 7. Organize skills clearly (deduplicate, use standard industry names).
 8. MAINTAIN FACTUAL ACCURACY. Never invent employers, dates, numbers, degrees, or experiences. If information is missing, leave that field as an empty string or empty array — do NOT fabricate.
